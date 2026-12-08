@@ -31,9 +31,6 @@ const formState = document.querySelector("#form-state");
 const successState = document.querySelector("#success-state");
 const form = document.querySelector("#lead-form");
 const downloadLink = document.querySelector("#material-download");
-const menuToggle = document.querySelector(".menu-toggle");
-const navLinks = document.querySelector(".nav-links");
-const menuToggleLabel = menuToggle.querySelector(".sr-only");
 let previousFocus = null;
 let selectedMaterial = null;
 
@@ -120,20 +117,6 @@ document.querySelectorAll(".faq-item button").forEach(button => {
     }
   });
 });
-
-menuToggle.addEventListener("click", () => {
-  const open = menuToggle.classList.toggle("is-open");
-  navLinks.classList.toggle("is-open", open);
-  menuToggle.setAttribute("aria-expanded", String(open));
-  menuToggleLabel.textContent = open ? "Fechar menu" : "Abrir menu";
-});
-
-navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
-  navLinks.classList.remove("is-open");
-  menuToggle.classList.remove("is-open");
-  menuToggle.setAttribute("aria-expanded", "false");
-  menuToggleLabel.textContent = "Abrir menu";
-}));
 
 function validateForm() {
   let valid = true;
@@ -226,18 +209,6 @@ if ("IntersectionObserver" in window) {
   revealElements.forEach(element => observer.observe(element));
 } else {
   revealElements.forEach(element => element.classList.add("is-visible"));
-}
-
-const sections = [...document.querySelectorAll("main section[id]")];
-const menuAnchors = [...document.querySelectorAll(".nav-links a")];
-if ("IntersectionObserver" in window) {
-  const sectionObserver = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (!entry.isIntersecting) return;
-      menuAnchors.forEach(anchor => anchor.classList.toggle("active", anchor.getAttribute("href") === `#${entry.target.id}`));
-    });
-  }, { rootMargin: "-35% 0px -55%", threshold: 0 });
-  sections.forEach(section => sectionObserver.observe(section));
 }
 
 document.querySelector("#year").textContent = new Date().getFullYear();
