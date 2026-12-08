@@ -48,8 +48,8 @@ svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke
 .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-top:32px}
 .microcopy{display:flex;align-items:center;gap:7px;margin:0;color:#b5c2d2;font-size:12px}
 .microcopy svg{width:15px;height:15px;color:var(--green)}
-.hero-art{position:relative;z-index:1;justify-self:center;max-width:360px;width:min(80%,360px);padding:10px;border:1px solid #ffffff1f;border-radius:16px}
-.hero-art img{width:100%;border-radius:9px}
+.hero-art{position:relative;z-index:1;justify-self:center;max-width:380px;width:min(85%,380px)}
+.hero-art img{width:100%}
 .material{position:relative;background:var(--soft)}
 .material-beam-grid{display:none}
 .material-section{padding:70px 0 85px}
@@ -153,7 +153,7 @@ svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke
  .brand-logo-htg{width:164px}
  .hero{grid-template-columns:minmax(0,1fr) minmax(270px,.58fr);min-height:610px;padding:65px 60px}
  .hero h1{font-size:clamp(3.25rem,6vw,4.75rem)}
- .hero-art{max-width:390px}
+ .hero-art{width:110%;max-width:440px}
  .material-section{padding-block:105px}
  .materials-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:22px;margin-top:50px}
  .material-card{grid-column:span 2}
@@ -167,7 +167,7 @@ svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke
 }
 @media(max-width:380px){
  .hero h1{font-size:2.55rem}
- .hero-art{width:min(72%,280px)}
+ .hero-art{width:min(80%,280px)}
 }
 @media(prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}
