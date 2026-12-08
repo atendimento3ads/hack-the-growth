@@ -5,12 +5,12 @@
   "lang": "pt-BR",
   "start_url": "./",
   "display": "browser",
-  "background_color": "#030305",
-  "theme_color": "#030305",
+  "background_color": "#03162E",
+  "theme_color": "#03162E",
   "icons": [
     {
-      "src": "assets/Group-86.png",
-      "sizes": "512x512",
+      "src": "assets/htg-favicon.png",
+      "sizes": "360x360",
       "type": "image/png",
       "purpose": "any"
     }

@@ -2,7 +2,7 @@
 
 > Biblioteca de guias gratuitos e práticos sobre apps e ferramentas digitais, criada pela 3ADS para ajudar profissionais a aplicar tecnologia e produtividade no dia a dia.
 
-- URL canônica: https://hackthegrowth.3ads.com.br/
+- URL canônica: https://htg.3ads.com.br/
 - Idioma: português do Brasil
 - Editora e responsável: 3ADS — https://3ads.com.br/
 - Acesso: gratuito mediante cadastro

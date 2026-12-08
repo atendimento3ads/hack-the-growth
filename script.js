@@ -13,7 +13,7 @@ const MATERIALS = {
   },
   chatgpt: {
     name: "Guia prático de ChatGPT",
-    url: "assets/pdfs/guia-pratico-chatgpt-3ads-2026.pdf"
+    url: "assets/pdfs/guia-pratico-chatgpt-3ads-v2-2026.pdf"
   },
   gemini: {
     name: "Guia prático de Gemini",

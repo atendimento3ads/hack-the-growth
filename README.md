@@ -7,7 +7,7 @@ Landing page de materiais da 3ADS, com captura de leads por PHP, envio por e-mai
 O arquivo `.cpanel.yml` publica a aplicação em:
 
 ```text
-/home1/carlo589/hackthegrowth.3ads.com.br
+/home1/carlo589/htg.3ads.com.br
 ```
 
 No cPanel, clone este repositório em uma pasta separada, por exemplo:
@@ -17,6 +17,10 @@ No cPanel, clone este repositório em uma pasta separada, por exemplo:
 ```
 
 Depois use **Git Version Control → Manage → Pull or Deploy → Update from Remote → Deploy HEAD Commit**.
+
+O deploy também instala `redirect/.htaccess` no document root de `hackthegrowth.3ads.com.br`, para redirecionar o domínio antigo ao endereço `https://htg.3ads.com.br/`. O registro DNS do domínio antigo precisa apontar para o servidor cPanel para que esse redirecionamento funcione.
+
+O guia de ChatGPT v2 usa um nome de arquivo novo para evitar que o cache de PDFs entregue a versão antiga. A URL anterior recebe um redirecionamento para a v2.
 
 ## Configuração privada do Apps Script
 

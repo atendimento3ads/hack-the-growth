@@ -1,0 +1,4 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^ https://htg.3ads.com.br/ [R=301,L,NE]
+</IfModule>
