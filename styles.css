@@ -148,6 +148,7 @@ svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke
 .reveal-delay-1{transition-delay:.06s}.reveal-delay-2{transition-delay:.12s}.reveal-delay-3{transition-delay:.18s}
 @media(min-width:640px){
  .hero{grid-template-columns:minmax(0,1fr) minmax(180px,.55fr);min-height:520px;padding:54px 45px}
+ .hero h1{font-size:clamp(2.75rem,6vw,3.25rem)}
  .hero-art{width:100%;max-width:300px}
  .materials-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .faq{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
@@ -161,6 +162,7 @@ svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke
  .brand-logo-htg{width:164px}
  .nav-cta{display:inline-flex}
  .hero{grid-template-columns:minmax(0,1fr) minmax(270px,.58fr);min-height:610px;padding:65px 60px}
+ .hero h1{font-size:clamp(3.25rem,6vw,4.75rem)}
  .hero-art{max-width:390px}
  .material-section{padding-block:105px}
  .materials-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:22px;margin-top:50px}
