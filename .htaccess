@@ -2,7 +2,6 @@ DirectoryIndex index.html
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
-  RewriteRule ^assets/pdfs/guia-pratico-claude-3ads-2026\.pdf$ /assets/pdfs/guia-pratico-claude-code-3ads-2026.pdf [R=301,L,NE]
   RewriteRule ^assets/pdfs/guia-pratico-chatgpt-3ads-2026\.pdf$ /assets/pdfs/guia-pratico-chatgpt-3ads-v2-2026.pdf [R=301,L,NE]
 </IfModule>
 

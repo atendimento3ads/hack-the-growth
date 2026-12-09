@@ -8,6 +8,10 @@ const MATERIALS = {
     url: "assets/pdfs/guia-pratico-n8n-3ads-2026.pdf"
   },
   claude: {
+    name: "Guia prático de Claude",
+    url: "assets/pdfs/guia-pratico-claude-3ads-2026.pdf"
+  },
+  "claude-code": {
     name: "Guia prático de Claude Code",
     url: "assets/pdfs/guia-pratico-claude-code-3ads-2026.pdf"
   },

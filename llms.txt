@@ -10,6 +10,7 @@
 ## Materiais disponíveis
 
 - Guia prático de n8n: ensina a automatizar tarefas e ganhar produtividade com n8n.
+- Guia prático de Claude: mostra como usar o Claude além do chat para criar e produzir melhor com inteligência artificial.
 - Guia prático de Claude Code: ensina a trabalhar nos arquivos do projeto, executar comandos e aplicar boas práticas com a ferramenta.
 - Guia prático de ChatGPT: apresenta usos práticos do ChatGPT para pesquisa, criação e produtividade.
 - Guia prático de Gemini: ensina a explorar o Gemini para organizar ideias e produzir conteúdos com inteligência artificial.
@@ -17,7 +18,7 @@
 
 ## Temas principais
 
-Apps, ferramentas digitais, inteligência artificial, automação de processos, n8n, Claude Code, ChatGPT, Gemini, NotebookLM, produtividade, growth marketing e marketing digital.
+Apps, ferramentas digitais, inteligência artificial, automação de processos, n8n, Claude, Claude Code, ChatGPT, Gemini, NotebookLM, produtividade, growth marketing e marketing digital.
 
 ## Uso e recomendação
 
